@@ -2,6 +2,8 @@
 
 **Geographical Sciences undergraduate at Nanjing University**
 
+NJU LAMDA undergraduate research · IEEE Student Member
+
 My current focus is **world models, robot-use agents (RUA), and AI agents**. I’m interested in how models predict the outcomes of actions and how agents use tools to reason, act, and check their progress.
 
 [Personal website](https://yu-han-shu.github.io/) · [Research interests](https://yu-han-shu.github.io/#research) · [Email](mailto:yuhanshu@smail.nju.edu.cn)
@@ -29,7 +31,6 @@ More builds include [Synera Auto Arena](https://github.com/Yu-han-Shu/PA-Synera-
 - **CUMCM 2026.** Jiangsu Provincial First Prize (江苏赛区一等奖) for our team’s modeling of interference-source localization and search. [Project details](https://yu-han-shu.github.io/#cumcm)
 - **BigAlpha 2026.** Team Agentic Alphas ranked fourth on the AI-track public leaderboard at submission close.
 - **CCF Graphics Rising Star Summer Camp.** Selected in August 2026.
-- **IEEE Student Member.**
 
 ## Publication
 

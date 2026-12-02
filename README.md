@@ -1,6 +1,6 @@
 # Yuhan Shu · 束宇涵
 
-**Geographical Sciences undergraduate at Nanjing University**
+**Undergraduate at Nanjing University working on AI research**
 
 NJU LAMDA undergraduate research · IEEE Student Member
 

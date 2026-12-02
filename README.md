@@ -2,31 +2,31 @@
 
 **Geographical Sciences undergraduate at Nanjing University**
 
-I study how AI agents reason with tools and make decisions in simulated and reconstructed environments. My work combines LLM reasoning experiments, navigation evaluation, and independent quantitative research.
+My current focus is **world models, robot-use agents (RUA), and AI agents**. I’m interested in how models predict the outcomes of actions and how agents use tools to reason, act, and check their progress.
 
-[Personal website](https://yu-han-shu.github.io/) · [Research](https://yu-han-shu.github.io/#research) · [Email](mailto:yuhanshu@smail.nju.edu.cn)
+[Personal website](https://yu-han-shu.github.io/) · [Research interests](https://yu-han-shu.github.io/#research) · [Email](mailto:yuhanshu@smail.nju.edu.cn)
 
-## Research
+## Research interests
 
-- **LLM mathematical reasoning with Lanzhe Guo (NJU LAMDA).** I implement and evaluate methods for choosing among candidate answers and allocating additional inference compute. I use per-problem comparisons and token accounting to study the trade-offs.
-- **World-model reading with Tianzuo Wang (NJU LAMDA).** I study how models represent environments and predict their dynamics for planning, including IRIS and Causal-JEPA.
+- **World models.** I study state representations and action-conditioned prediction for planning. My recent work includes reproduction experiments on planning from pixels with [LeWorldModel](https://arxiv.org/abs/2603.19312). I have also studied IRIS and Causal-JEPA with Tianzuo Wang (NJU LAMDA).
+- **Robot-use agents (RUA).** I’m exploring how agents combine perception, code, and feedback for robot manipulation, with current work preparing a RoboDojo evaluation setup. [RUA paper](https://arxiv.org/abs/2611.01560)
+- **AI agents.** I’m interested in tool use and the evaluation of multi-step reasoning. With Lanzhe Guo (NJU LAMDA), I help evaluate answer selection and allocation of additional inference compute for mathematical reasoning. [MathAgent prototype](https://github.com/Yu-han-Shu/mathagent_demo)
 
-## Selected projects
+## Side projects
 
-| Project | What I worked on |
+| Project | Description |
 | --- | --- |
-| [WorldGuard](https://github.com/Yu-han-Shu/WorldGuard) | Coordinated an indoor navigation evaluation workbench, designed test scenarios, and integrated independent geometric checks and failure/recovery replay in 2D simulation. [Demo](https://www.bilibili.com/video/BV1dQJ66tEsV/) · [Validation](https://github.com/Yu-han-Shu/WorldGuard/blob/main/docs/VALIDATION.md) |
-| [RealityScan UV-to-3D Navigation](https://github.com/Yu-han-Shu/realityscan-uv3d-navigation) | Built a pipeline that maps image coordinates into reconstructed 3D scenes and plans collision-aware paths. The saved offline evaluation covered 25 paths in five scenes and found no collision violations at 4,172 checked path points. |
-| [MathAgent Demo](https://github.com/Yu-han-Shu/mathagent_demo) | Built a runnable LLM solver–verifier prototype with SymPy tools, batch experiments, structured logs, and offline reports on a small example problem set. |
-| [Quant Factor Research Lab](https://github.com/Yu-han-Shu/quant-factor-research-lab) | Built a Python framework for factor evaluation, walk-forward validation, multiple-testing control, and cost-aware backtesting. The public demo uses simulated data. |
-| [BallotScope](https://yu-han-shu.github.io/#ballotscope) | An independent prediction-market study that aligned news, vote-count updates, and market quotes by arrival time to test news signals. |
-| [CUMCM 2026 · Localization and Search](https://yu-han-shu.github.io/#cumcm) | Modeled interference-source localization under measurement error and planned sequential search. Our team received a Jiangsu Provincial First Prize (江苏赛区一等奖) for Problem B. |
+| [WorldGuard](https://github.com/Yu-han-Shu/WorldGuard) | Team side project for testing routes and replaying failures and recoveries in a 2D navigation simulator. [Demo](https://www.bilibili.com/video/BV1dQJ66tEsV/) |
+| [RealityScan UV-to-3D](https://github.com/Yu-han-Shu/realityscan-uv3d-navigation) | Geometry experiment in image-to-scene localization and point-cloud path planning. |
+| [Quant Factor Research Lab](https://github.com/Yu-han-Shu/quant-factor-research-lab) | Python framework for factor evaluation, walk-forward validation, and cost-aware backtesting. The public demo uses simulated data. |
+| [BallotScope](https://yu-han-shu.github.io/#ballotscope) | Independent study of news signals in prediction markets using arrival-time alignment. |
 
-More code on GitHub includes [Synera Auto Arena](https://github.com/Yu-han-Shu/PA-Synera-Synergy-Auto-Arena), [New-Energy Strategic Radar](https://github.com/Yu-han-Shu/new-energy-strategic-radar), and [NJU Dining Demo](https://github.com/Yu-han-Shu/njudining-agent).
+More builds include [Synera Auto Arena](https://github.com/Yu-han-Shu/PA-Synera-Synergy-Auto-Arena), [New-Energy Strategic Radar](https://github.com/Yu-han-Shu/new-energy-strategic-radar), and [NJU Dining Demo](https://github.com/Yu-han-Shu/njudining-agent).
 
 ## Experience and honors
 
-- **Software and industry data intern, Jiangsu Runlan Times New Energy Technology Co., Ltd.** I contributed to source review and search for an internal industry intelligence platform and to member onboarding and demand posting for a WeChat mini-program. [Project details](https://yu-han-shu.github.io/#internship)
+- **Software and industry data intern, Jiangsu Runlan Times New Energy Technology Co., Ltd.** Contributed to an internal industry intelligence platform and a WeChat industry-community mini-program. [Project details](https://yu-han-shu.github.io/#internship)
+- **CUMCM 2026.** Jiangsu Provincial First Prize (江苏赛区一等奖) for our team’s modeling of interference-source localization and search. [Project details](https://yu-han-shu.github.io/#cumcm)
 - **BigAlpha 2026.** Team Agentic Alphas ranked fourth on the AI-track public leaderboard at submission close.
 - **CCF Graphics Rising Star Summer Camp.** Selected in August 2026.
 - **IEEE Student Member.**

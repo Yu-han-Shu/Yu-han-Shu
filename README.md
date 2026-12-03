@@ -14,10 +14,13 @@ My current focus is **world models, robot-use agents (RUA), and AI agents**. I�
 - **Robot-use agents (RUA).** I’m exploring how agents combine perception, code, and feedback for robot manipulation, with current work preparing a RoboDojo evaluation setup. [RUA paper](https://arxiv.org/abs/2611.01560)
 - **AI agents.** I’m interested in tool use and the evaluation of multi-step reasoning. With Lanzhe Guo (NJU LAMDA), I help evaluate answer selection and allocation of additional inference compute for mathematical reasoning. [MathAgent prototype](https://github.com/Yu-han-Shu/mathagent_demo)
 
-## Experience and publication
+## Industry experience
 
-- **Software and industry data intern · 江苏润岚时代新能源科技有限公司 (Runlan Times), Summer 2026.** I helped build an industry intelligence platform and a WeChat community mini-program. Runlan’s business includes aftermarket services for CATL (宁德时代). [Internship](https://yu-han-shu.github.io/#internship)
-- **Physics education.** Xu, X. and **Shu, Y.** [跨学科研究性学习：“拔创人才”前置培养的有效路径——以“匀变速直线运动的位移与时间的关系”为例](https://www.rdfybk.com/qw/detail?id=861333). *中学物理*, 2024(11), 6–8. I contributed the Python motion modeling. Reprinted in full in *人大复印报刊资料·中学物理教与学*, 2024(08).
+**Jiangsu Runlan Times New Energy Technology Co., Ltd.** (江苏润岚时代新能源科技有限公司) · Software & Industry Data Intern, Summer 2026. I helped build an industry intelligence platform and a WeChat community mini-program. Runlan provides aftermarket services for CATL’s battery business. [Internship](https://yu-han-shu.github.io/#internship)
+
+## Publication
+
+Xiaotao Xu and **Yuhan Shu**. *Interdisciplinary Inquiry-Based Learning for Early Talent Development: A Case Study of Displacement–Time Relations in Uniformly Accelerated Motion* (English translation of the Chinese title). *Middle School Physics* (中学物理), 2024, no. 11, pp. 6–8. Reprinted in *High School Education: Physics Teaching and Learning* (中学物理教与学), 2024, no. 8, pp. 14–16. [Chinese title and bibliographic details](https://yu-han-shu.github.io/#publication)
 
 ## Quantitative research
 
@@ -40,4 +43,4 @@ More builds include [Synera Auto Arena](https://github.com/Yu-han-Shu/PA-Synera-
 - **CUMCM 2026.** Jiangsu Provincial First Prize (江苏赛区一等奖) for our team’s modeling of interference-source localization and search. [Project details](https://yu-han-shu.github.io/#cumcm)
 - **CCF Graphics Rising Star Summer Camp.** Selected in August 2026.
 
-<sub>Updated December 2, 2026.</sub>
+<sub>Updated December 3, 2026.</sub>
